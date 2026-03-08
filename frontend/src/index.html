@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Autor - Biblioteca</title>
+    <script src="../dist/index2.js" type="module"></script> </head>
+<body>
+    <div id="app">
+        <section>
+            <h2>1. Cadastro de Autor</h2>
+            <form id="formAutor">
+                <input type="text" id="nomeAutor" placeholder="Nome do Autor">
+                <input type="text" id="nacionalidade" placeholder="Nacionalidade">
+                <input type="date" id="nascimentoAutor">
+                <button type="button" id="btnSalvarAutor">Salvar Autor</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>2. Cadastro de Livro</h2>
+            <form id="formLivro">
+                <input type="text" id="tituloLivro" placeholder="Título do Livro">
+                <input type="number" id="anoPublicacao" placeholder="Ano">
+                <input type="text" id="isbn" placeholder="ISBN">
+                <input type="number" id="quantidade" placeholder="Qtd. em Estoque">
+                <select id="selectAutor">
+                    <option value="">Selecione um Autor</option>
+                </select>
+                <button type="button" id="btnSalvarLivro">Salvar Livro</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>3. Registrar Empréstimo</h2>
+            <form id="formEmprestimo">
+                <input type="number" id="usuarioId" placeholder="ID do Usuário">
+                <input type="text" id="livrosIds" placeholder="IDs dos Livros (ex: 1, 2, 5)">
+                <input type="number" id="prazo" placeholder="Dias para devolução (ex: 7)">
+                <button type="button" id="btnEmprestar">Confirmar Empréstimo</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>4. Cadastro de Usuário</h2>
+            <form id="formUsuario">
+                <input type="text" id="nomeUsuario" placeholder="Nome Completo">
+                <input type="email" id="emailUsuario" placeholder="E-mail">
+                <input type="text" id="telUsuario" placeholder="Telefone">
+                <button type="button" id="btnSalvarUsuario">Cadastrar Usuário</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>📋 Painel de Consulta</h2>
+            <div style="display: flex; gap: 20px;">
+                <div>
+                    <h3>Usuários</h3>
+                    <ul id="listaUsuarios"></ul>
+                </div>
+                <div>
+                    <h3>Livros (Disponíveis)</h3>
+                    <ul id="listaLivros"></ul>
+                </div>
+                <div>
+                    <h3>Emprestimos</h3>
+                    <ul id="listaEmprestimos"></ul>
+                </div>
+            </div>
+        </section>
+    </div>  
+</body>
+</html>

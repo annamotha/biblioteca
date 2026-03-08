@@ -1,0 +1,15 @@
+# Awesome Project Build with TypeORM
+
+Steps to run this project:
+
+1. Run `npm i` command
+2. Setup database settings inside `data-source.ts` file
+3. Run `npm start` command
+4. Open `http://localhost:3000` in your browser
+5. You can use Postman to test the API endpoints
+
+## API Endpoints
+
+- `POST /users` - Create a new user
+- `GET /users` - Get all users
+- `GET /users/:id` - Get a user by ID
